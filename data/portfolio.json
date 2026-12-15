@@ -80,19 +80,6 @@
       "icon": "⚡"
     },
     {
-      "id": "nids",
-      "title": "AI-Powered NIDS",
-      "subtitle": "Network Intrusion Detection System",
-      "description": "Real-time ML-based Network Intrusion Detection System with observability. Uses ensemble ML models to classify network traffic, detect anomalies, and visualize security events on a live dashboard.",
-      "category": "ML Security",
-      "tags": ["Scikit-learn", "XGBoost", "MLflow", "Security"],
-      "live": "",
-      "github": "https://github.com/tarun89034/AI-Powered-Network-Intrusion-Detection-System-NIDS-with-Real-Time-ML-Observability",
-      "color": "#EF4444",
-      "gradient": "from-red-600/30 to-rose-900/60",
-      "icon": "🔒"
-    },
-    {
       "id": "portfolio-opt",
       "title": "Portfolio Optimization",
       "subtitle": "Modern Portfolio Theory Engine",
@@ -121,6 +108,19 @@
   ],
   "backendProjects": [
     {
+      "id": "packet-analyzer",
+      "title": "Packet Analyzer",
+      "subtitle": "Multi-threaded C++20 Network Flow Engine",
+      "description": "C++20 pcap analyzer that rebuilds bidirectional flows, identifies TLS, HTTP and DNS traffic by deep packet inspection, and flags port scans and SYN floods. Zero-copy decoding from a memory-mapped file, worker threads joined by lock-free SPSC queues and a custom open-addressing flow table reach about 14 million packets/s, with each component benchmarked against its standard-library equivalent.",
+      "category": "Systems / C++",
+      "tags": ["C++20", "Lock-free", "Multithreading", "Networking"],
+      "live": "",
+      "github": "https://github.com/tarun89034/AI-Powered-Network-Intrusion-Detection-System-NIDS-with-Real-Time-ML-Observability",
+      "color": "#EF4444",
+      "gradient": "from-red-600/30 to-rose-900/60",
+      "icon": "📡"
+    },
+    {
       "id": "vendor-perf",
       "title": "Vendor Performance Analysis",
       "subtitle": "Supply Chain Intelligence Platform",
@@ -135,7 +135,7 @@
     }
   ],
   "skills": {
-    "languages": ["Python", "JavaScript", "TypeScript", "SQL", "Bash"],
+    "languages": ["Python", "C++", "JavaScript", "TypeScript", "SQL", "Bash"],
     "aiMl": ["PyTorch", "TensorFlow", "Scikit-learn", "LangChain", "HuggingFace", "OpenAI", "LlamaIndex"],
     "backend": ["FastAPI", "Node.js", "PostgreSQL", "MongoDB", "Redis", "Docker"],
     "cloud": ["AWS", "GCP", "Vercel", "HuggingFace Spaces", "MLflow"],
