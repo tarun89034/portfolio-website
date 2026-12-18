@@ -332,25 +332,21 @@
       ]
     },
     {
-      "id": "nids",
+      "id": "packet-analyzer",
       "type": "github",
-      "title": "AI Powered NIDS",
-      "description": "Developed a production-grade AI-NIDS that modernizes legacy Deep Packet Inspection (DPI) into a modular, real-time intelligence platform. The system captures live network traffic, extracts complex statistical flow features aligned with industry-standard benchmarks, and employs dual-layer Machine Learning (Isolation Forest for zero-day anomalies and Random Forest for known attack patterns). \n **Key Features:** \n - ***Real-World Training:*** Integrated kagglehub for automated, memory-safe ingestion and training on 250,000+ records of cleaned CICIDS2017 data.\n - ***Live Observability:*** Built a responsive React/Vite dashboard featuring protocol distribution charts, live traffic volume tracking, and prioritized security alert tables.\n - ***Privacy-First Design:*** Implemented a custom IP-hashing utility on the frontend to anonymize sensitive internal addresses, making the project safe for public portfolio galleries and LinkedIn demos.\n - ***Modular Pipeline:*** Decoupled architecture with a FastAPI backend, SQLite persistence, and a standalone packet-sniffing orchestrated via background threads.",
+      "title": "Packet Analyzer",
+      "description": "C++20 pcap analyzer that rebuilds bidirectional flows, identifies TLS, HTTP and DNS traffic by deep packet inspection, and flags port scans and SYN floods.\n **Key Features:**\n - ***Zero-Copy Decoding:*** Packets are decoded straight from a memory-mapped pcap file, with no per-packet copies.\n - ***Lock-Free Pipeline:*** Worker threads are joined by lock-free SPSC queues.\n - ***Custom Flow Table:*** An open-addressing hash table tracks bidirectional flows.\n - ***Throughput:*** The pipeline reaches about 14 million packets/s, with each component benchmarked against its standard-library equivalent.",
       "image": "https://raw.githubusercontent.com/tarun89034/portfolio-website/main/asset/thumbnails/ideogram-v3.0_Create_a_cinematic_Netflix-style_poster_for_a_project_titled_AI-NIDS_._Scene_Dar-0.jpg",
       "heroVideo": "",
       "video": "",
-      "screenshots": [
-        "https://raw.githubusercontent.com/tarun89034/portfolio-website/main/asset/screenshots/Screenshot%202026-04-15%20164926.png",
-        "https://raw.githubusercontent.com/tarun89034/portfolio-website/main/asset/screenshots/Screenshot%202026-04-15%20165230.png"
-      ],
-      "github": "https://github.com/tarun89034/AI-Powered-Network-Intrusion-Detection-System-NIDS-with-Real-Time-ML-Observability",
+      "screenshots": [],
+      "github": "https://github.com/tarun89034/Packet-Analyzer",
       "live": "",
       "tech": [
-        "WebSockets",
-        "ML",
-        "React",
-        "Scapy",
-        "Python"
+        "C++20",
+        "Lock-free",
+        "Multithreading",
+        "Networking"
       ]
     }
   ],
