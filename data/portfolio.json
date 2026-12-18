@@ -115,7 +115,7 @@
       "category": "Systems / C++",
       "tags": ["C++20", "Lock-free", "Multithreading", "Networking"],
       "live": "",
-      "github": "https://github.com/tarun89034/AI-Powered-Network-Intrusion-Detection-System-NIDS-with-Real-Time-ML-Observability",
+      "github": "https://github.com/tarun89034/Packet-Analyzer",
       "color": "#EF4444",
       "gradient": "from-red-600/30 to-rose-900/60",
       "icon": "📡"
